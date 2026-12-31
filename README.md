@@ -1,4 +1,7 @@
-# SMS for the UV-K6 / UV-K5 V3 / UV-K1
+# F4HWN-Direct-FSK-SMS-Messaging-app
+This app allows messaging to fsk compatible radios. (Other K6's or the uv-32)
+
+For the Quansheng UV-K6 / UV-K5 V3 / UV-K1.
 
 An app for the [F4HWN Fusion firmware](https://github.com/armel/uv-k1-k5v3-firmware-custom), v8.0.0.
 
@@ -51,3 +54,8 @@ implementation: no WaveX code (GPL-3.0) is in this repository.
 `./test/interop.sh <wavex-uv32>/src/main.c` runs the app against WaveX's own code,
 taken from its source tree, on a simulated channel (lost packets, inverted FSK,
 busy channel).
+
+## License
+
+GPL-3.0 (`LICENSE`). The files in `sdk/` and the `Dockerfile` come from the
+F4HWN firmware and stay under the Apache License 2.0 (`sdk/LICENSE`, `NOTICE`).
