@@ -1,0 +1,9 @@
+/build/
+*.elf
+*.bin
+*.map
+*.app
+sms_assets.h
+test/out/
+__pycache__/
+.DS_Store
